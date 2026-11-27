@@ -1,0 +1,90 @@
+{
+ "G": {
+  "pairs": 225,
+  "genre_auc_full": 0.9372,
+  "genre_auc_matched": 0.4619,
+  "zero_shot_matched": {
+   "LL_8": 0.7376,
+   "FDG_8": 0.7485,
+   "BINO_8": 0.7936,
+   "LRANK_8": 0.7252,
+   "LUM_8": 0.6834,
+   "LL_17": 0.672,
+   "FDG_17": 0.6743,
+   "BINO_17": 0.7436,
+   "LRANK_17": 0.6562,
+   "LUM_17": 0.5948
+  },
+  "best_zero_shot": 0.7936,
+  "gens": {
+   "Gemini 3 Flash": 45,
+   "Kimi K2.5": 35,
+   "Gemini 1.5 Flash": 28,
+   "Gemini 3.1 Pro": 23,
+   "DeepSeek-V3.2": 20,
+   "Claude 3.5 Sonnet": 11,
+   "copilot": 11,
+   "GPT-5 Mini": 10,
+   "chatgpt 5.2": 9,
+   "GLM 4.7": 8,
+   "gpt-5 Mini": 8,
+   "GPT-5.3": 6,
+   "GPT mini": 6,
+   "Grok-4.1 Fast": 3,
+   "Grok-4 Fast": 1,
+   "Qwen 3 Max": 1
+  },
+  "verdict": "NO-GO"
+ },
+ "H": {
+  "per": [
+   {
+    "gen": "DeepSeek-V3.2",
+    "n": 20,
+    "FDG8": 0.541,
+    "RAW": 0.644,
+    "RESID": 0.772
+   },
+   {
+    "gen": "Gemini 1.5 Flash",
+    "n": 28,
+    "FDG8": 0.707,
+    "RAW": 0.853,
+    "RESID": 0.853
+   },
+   {
+    "gen": "Gemini 3 Flash",
+    "n": 45,
+    "FDG8": 0.76,
+    "RAW": 0.666,
+    "RESID": 0.69
+   },
+   {
+    "gen": "Gemini 3.1 Pro",
+    "n": 23,
+    "FDG8": 0.699,
+    "RAW": 0.765,
+    "RESID": 0.773
+   },
+   {
+    "gen": "Kimi K2.5",
+    "n": 35,
+    "FDG8": 0.79,
+    "RAW": 0.789,
+    "RESID": 0.758
+   }
+  ],
+  "macro": {
+   "FDG8": 0.6995,
+   "RAW": 0.7432,
+   "RESID": 0.769
+  },
+  "best_baseline": "RAW",
+  "gain": 0.0258,
+  "ci": [
+   -0.0124,
+   0.0787
+  ],
+  "verdict": "NO-GO"
+ }
+}

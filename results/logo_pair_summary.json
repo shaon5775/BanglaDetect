@@ -1,0 +1,123 @@
+{
+ "per_generator": [
+  {
+   "gen": "Claude 3.5 Sonnet",
+   "n": 20,
+   "FDG8": 0.849,
+   "SUPLF": 0.913,
+   "CHAR": 0.99
+  },
+  {
+   "gen": "DeepSeek-V3.2",
+   "n": 108,
+   "FDG8": 0.689,
+   "SUPLF": 0.725,
+   "CHAR": 0.988
+  },
+  {
+   "gen": "GLM 4.7",
+   "n": 21,
+   "FDG8": 0.814,
+   "SUPLF": 0.825,
+   "CHAR": 1.0
+  },
+  {
+   "gen": "GPT-5 Mini",
+   "n": 33,
+   "FDG8": 0.708,
+   "SUPLF": 0.809,
+   "CHAR": 0.986
+  },
+  {
+   "gen": "GPT-5.3",
+   "n": 44,
+   "FDG8": 0.874,
+   "SUPLF": 0.806,
+   "CHAR": 1.0
+  },
+  {
+   "gen": "Gemini 1.5 Flash",
+   "n": 63,
+   "FDG8": 0.775,
+   "SUPLF": 0.782,
+   "CHAR": 0.997
+  },
+  {
+   "gen": "Gemini 3 Flash",
+   "n": 227,
+   "FDG8": 0.765,
+   "SUPLF": 0.749,
+   "CHAR": 0.988
+  },
+  {
+   "gen": "Gemini 3.1 Pro",
+   "n": 49,
+   "FDG8": 0.659,
+   "SUPLF": 0.702,
+   "CHAR": 0.982
+  },
+  {
+   "gen": "Grok-4 Fast",
+   "n": 58,
+   "FDG8": 0.894,
+   "SUPLF": 0.925,
+   "CHAR": 0.998
+  },
+  {
+   "gen": "Grok-4.1 Fast",
+   "n": 20,
+   "FDG8": 0.928,
+   "SUPLF": 0.977,
+   "CHAR": 1.0
+  },
+  {
+   "gen": "Kimi K2.5",
+   "n": 35,
+   "FDG8": 0.822,
+   "SUPLF": 0.717,
+   "CHAR": 0.908
+  },
+  {
+   "gen": "Qwen 3 Max",
+   "n": 20,
+   "FDG8": 0.869,
+   "SUPLF": 0.955,
+   "CHAR": 1.0
+  },
+  {
+   "gen": "chatgpt 5.2",
+   "n": 51,
+   "FDG8": 0.811,
+   "SUPLF": 0.811,
+   "CHAR": 1.0
+  },
+  {
+   "gen": "gpt-5 Mini",
+   "n": 20,
+   "FDG8": 0.772,
+   "SUPLF": 0.821,
+   "CHAR": 0.999
+  }
+ ],
+ "macro": {
+  "FDG8": 0.802,
+  "SUPLF": 0.8226,
+  "CHAR": 0.9883
+ },
+ "SUPLF": {
+  "gain": 0.0206,
+  "ci": [
+   -0.0081,
+   0.0472
+  ],
+  "verdict": "NO-GO"
+ },
+ "CHAR": {
+  "gain": 0.1863,
+  "ci": [
+   0.1474,
+   0.2259
+  ],
+  "verdict": "GO"
+ }
+}

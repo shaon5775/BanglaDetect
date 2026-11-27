@@ -1,0 +1,57 @@
+{
+ "per": {
+  "Meta-Llama-3.1-8B-Instruct": {
+   "PMCT": 0.9873,
+   "POOLED": 0.9928,
+   "CHARM": 0.9098,
+   "CHAR_UNMASKED": 0.9103,
+   "FDG": 0.9772,
+   "LL": 0.9562,
+   "BINO": 0.9774,
+   "n_ai": 149,
+   "n_h": 200
+  },
+  "Qwen2.5-7B-Instruct": {
+   "PMCT": 0.9335,
+   "POOLED": 0.9652,
+   "CHARM": 0.9544,
+   "CHAR_UNMASKED": 0.9583,
+   "FDG": 0.9536,
+   "LL": 0.8353,
+   "BINO": 0.9009,
+   "n_ai": 195,
+   "n_h": 200
+  },
+  "gemma-2-9b-it": {
+   "PMCT": 0.8972,
+   "POOLED": 0.901,
+   "CHARM": 0.8686,
+   "CHAR_UNMASKED": 0.8703,
+   "FDG": 0.8376,
+   "LL": 0.8854,
+   "BINO": 0.8588,
+   "n_ai": 67,
+   "n_h": 200
+  }
+ },
+ "macro": {
+  "PMCT": 0.9393,
+  "POOLED": 0.953,
+  "CHARM": 0.9109,
+  "CHAR_UNMASKED": 0.913,
+  "FDG": 0.9228,
+  "LL": 0.8923,
+  "BINO": 0.9124
+ },
+ "best_baseline": "POOLED",
+ "gain": -0.0137,
+ "ci": [
+  -0.0233,
+  -0.0045
+ ],
+ "F_verdict": "NO-GO",
+ "E_char_unmasked_macro": 0.913,
+ "E_verdict": "SHORTCUT-REMAINS",
+ "n_train_prefixes": 300,
+ "n_test_prefixes": 200
+}

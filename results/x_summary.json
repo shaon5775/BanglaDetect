@@ -1,0 +1,9 @@
+{"source": "Kaggle shaon5775/paper11-x Version 1, 27 Nov 2026, 41 min, T4 x2 (prereg_W_X.md); numbers copied from the run log",
+ "X1_in_source_LOGO_G2_macro": {"CHAR": 0.9648, "BINO_8": 0.8082, "P": 0.8501, "BanglaBERT": 0.9884, "XLM-R": 0.967},
+ "X1_note": "LOGO test folds = held-out generator AI + 25% human sample (h3i.py splits); CHAR reproduces 0.965",
+ "X1_per_fold_partial": {"Claude 3.5 Sonnet": {"CHAR": 0.9635, "BINO_8": 0.9439, "P": 0.9338, "BanglaBERT": 0.998, "XLM-R": 0.9872},
+   "DeepSeek-V3.2": {"CHAR": 0.9035, "BINO_8": 0.6571, "P": 0.737, "BanglaBERT": 0.9451, "XLM-R": 0.9123},
+   "GLM 4.7": {"CHAR": 0.9967, "BINO_8": 0.8874, "P": 0.9604, "BanglaBERT": 0.9996, "XLM-R": 0.9902},
+   "Gemini 1.5 Flash": {"CHAR": 0.9903, "BINO_8": 0.8534, "P": 0.9141, "BanglaBERT": 0.9923, "XLM-R": 0.9739},
+   "Gemini 3 Flash": {"CHAR": 0.9592, "BINO_8": 0.7067, "P": 0.7362, "BanglaBERT": 0.9986, "XLM-R": 0.9923}},
+ "X2_cross_source_openmodel_to_G2_macro": {"CHAR": 0.7893, "BanglaBERT": 0.834, "XLM-R": 0.8094, "BINO_8": 0.8172, "P": 0.8561}}

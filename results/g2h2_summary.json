@@ -1,0 +1,106 @@
+{
+ "G": {
+  "pairs": 611,
+  "genre_auc_full": 0.9462,
+  "genre_auc_matched": 0.4577,
+  "zero_shot_matched": {
+   "LL": 0.6628,
+   "FDG": 0.6967,
+   "BINO": 0.7447,
+   "LRANK": 0.644,
+   "LUM": 0.5896
+  },
+  "best_zero_shot": 0.7447,
+  "gens": {
+   "Gemini 3 Flash": 161,
+   "Kimi K2.5": 99,
+   "Gemini 1.5 Flash": 87,
+   "Gemini 3.1 Pro": 78,
+   "DeepSeek-V3.2": 43,
+   "chatgpt 5.2": 28,
+   "Claude 3.5 Sonnet": 26,
+   "GLM 4.7": 18,
+   "GPT-5 Mini": 14,
+   "GPT-5.3": 13,
+   "gpt-5 Mini": 11,
+   "copilot": 11,
+   "Grok-4 Fast": 9,
+   "GPT mini": 6,
+   "Grok-4.1 Fast": 4,
+   "Qwen 3 Max": 3
+  },
+  "verdict": "GO"
+ },
+ "H": {
+  "per": [
+   {
+    "gen": "Claude 3.5 Sonnet",
+    "n": 26,
+    "FDG8": 0.77,
+    "RAW": 0.888,
+    "RESID": 0.886
+   },
+   {
+    "gen": "DeepSeek-V3.2",
+    "n": 43,
+    "FDG8": 0.622,
+    "RAW": 0.498,
+    "RESID": 0.526
+   },
+   {
+    "gen": "GLM 4.7",
+    "n": 18,
+    "FDG8": 0.838,
+    "RAW": 0.829,
+    "RESID": 0.837
+   },
+   {
+    "gen": "Gemini 1.5 Flash",
+    "n": 87,
+    "FDG8": 0.632,
+    "RAW": 0.82,
+    "RESID": 0.842
+   },
+   {
+    "gen": "Gemini 3 Flash",
+    "n": 161,
+    "FDG8": 0.694,
+    "RAW": 0.522,
+    "RESID": 0.596
+   },
+   {
+    "gen": "Gemini 3.1 Pro",
+    "n": 78,
+    "FDG8": 0.609,
+    "RAW": 0.685,
+    "RESID": 0.738
+   },
+   {
+    "gen": "Kimi K2.5",
+    "n": 99,
+    "FDG8": 0.777,
+    "RAW": 0.686,
+    "RESID": 0.727
+   },
+   {
+    "gen": "chatgpt 5.2",
+    "n": 28,
+    "FDG8": 0.704,
+    "RAW": 0.827,
+    "RESID": 0.883
+   }
+  ],
+  "macro": {
+   "FDG8": 0.7058,
+   "RAW": 0.7196,
+   "RESID": 0.7543
+  },
+  "best_baseline": "RAW",
+  "gain": 0.0346,
+  "ci": [
+   0.0183,
+   0.0512
+  ],
+  "verdict": "NO-GO"
+ }
+}
