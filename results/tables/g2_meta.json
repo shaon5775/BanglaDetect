@@ -1,0 +1,21 @@
+{
+ "n_gens": 8,
+ "gens": [
+  "Gemini 3 Flash",
+  "Kimi K2.5",
+  "Gemini 1.5 Flash",
+  "Gemini 3.1 Pro",
+  "DeepSeek-V3.2",
+  "chatgpt 5.2",
+  "Claude 3.5 Sonnet",
+  "GLM 4.7"
+ ],
+ "length": {
+  "BINO_8": 0.002,
+  "FDG_8": -0.121,
+  "QT": 0.095,
+  "CLC_eng": 0.272,
+  "P": 0.05,
+  "auroc_NTOK": 0.4981
+ }
+}
