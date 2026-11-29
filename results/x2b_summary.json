@@ -1,0 +1,17 @@
+{
+ "source": "Kaggle shaon5775/paper11-x2b Version 3, 29 Nov 2026, 479 s, T4 x2; numbers copied from the run log",
+ "overlapping_open_set_humans_removed": 108,
+ "of": 500,
+ "X2b_macro_no_overlap": {
+  "CHAR": 0.7453,
+  "BanglaBERT": 0.8257,
+  "XLM-R": 0.8372,
+  "BINO_8": 0.8172,
+  "P": 0.8561
+ },
+ "NLLB_tokens_G2": {
+  "max": 255,
+  "mean": 167.8,
+  "n_over_256": 0
+ }
+}

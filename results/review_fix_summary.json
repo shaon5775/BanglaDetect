@@ -1,0 +1,64 @@
+{
+ "check_P_batch_macro": 0.8561,
+ "A_overlap_humans": 108,
+ "A_open_set_humans": 500,
+ "A_overlap_ai": 16,
+ "B_full": {
+  "train_texts": 1528,
+  "char": 0.7893,
+  "teacher": 0.849,
+  "adapted_N": 0.8616
+ },
+ "B_no_overlap": {
+  "train_texts": 1420,
+  "char": 0.7453,
+  "teacher": 0.849,
+  "adapted_N": 0.8373
+ },
+ "C_deployment": {
+  "batch": {
+   "macro_auroc": 0.856,
+   "sd": 0.0159,
+   "tpr_at_5pct_fpr": 0.4587
+  },
+  "ref_human_only": {
+   "macro_auroc": 0.8506,
+   "sd": 0.0162,
+   "tpr_at_5pct_fpr": 0.434
+  },
+  "ref_10pct_ai": {
+   "macro_auroc": 0.8522,
+   "sd": 0.016,
+   "tpr_at_5pct_fpr": 0.443
+  },
+  "ref_50pct_ai": {
+   "macro_auroc": 0.856,
+   "sd": 0.0156,
+   "tpr_at_5pct_fpr": 0.4544
+  },
+  "ref_90pct_ai": {
+   "macro_auroc": 0.8569,
+   "sd": 0.0154,
+   "tpr_at_5pct_fpr": 0.4662
+  }
+ },
+ "D_text_bootstrap": {
+  "gain": 0.0389,
+  "ci": [
+   0.024,
+   0.0537
+  ]
+ },
+ "D_sign_test": {
+  "wins": 8,
+  "of": 8,
+  "p_two_sided": 0.0078
+ },
+ "E_genre_only_G2": {
+  "auroc": 0.4577,
+  "ci": [
+   0.4289,
+   0.4903
+  ]
+ }
+}
